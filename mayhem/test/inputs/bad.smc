@@ -1,0 +1,7 @@
+"Root"
+{
+	"a"	"1"
+	"esc"	"x\ty\"z"
+	// comment
+	"Sub" { "k" "v" }
+	/* block */ "unterminated

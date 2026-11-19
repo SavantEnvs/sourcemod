@@ -1,0 +1,4 @@
+{
+"classname" "worldspawn"
+"key" missing-quote
+}

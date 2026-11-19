@@ -1,0 +1,172 @@
+start
+L2 section [Phrases]
+L4 section [Yes]
+L5 kv [en]=[Yes]
+L6 leave
+L9 section [No]
+L10 kv [en]=[No]
+L11 leave
+L14 section [No matching client]
+L15 kv [en]=[No matching client was found.]
+L16 leave
+L19 section [No matching clients]
+L20 kv [en]=[No matching clients were found.]
+L21 leave
+L24 section [More than one client matches]
+L25 kv [#format]=[{1:s}]
+L26 kv [en]=[More than one client matches the pattern "{1}"]
+L27 leave
+L30 section [More than one client matched]
+L31 kv [en]=[More than one client matched the given pattern.]
+L32 leave
+L35 section [Player no longer available]
+L36 kv [en]=[The player you selected is no longer available.]
+L37 leave
+L40 section [Kick player]
+L41 kv [en]=[Kick player]
+L42 leave
+L45 section [Kicked by admin]
+L46 kv [en]=[Kicked by administrator]
+L47 leave
+L50 section [Changing map]
+L51 kv [#format]=[{1:s}]
+L52 kv [en]=[Changing map to {1}...]
+L53 leave
+L56 section [Map was not found]
+L57 kv [#format]=[{1:s}]
+L58 kv [en]=[Map {1} was not found.]
+L59 leave
+L62 section [Unable to target]
+L63 kv [en]=[You cannot target this player.]
+L64 leave
+L67 section [Name]
+L68 kv [en]=[Name]
+L69 leave
+L72 section [Access]
+L73 kv [en]=[Access]
+L74 leave
+L77 section [See console for output]
+L78 kv [en]=[See console for output.]
+L79 leave
+L82 section [Cannot target bot]
+L83 kv [en]=[Unable to perform this command on a bot.]
+L84 leave
+L87 section [Unable to find cvar]
+L88 kv [#format]=[{1:s}]
+L89 kv [en]=[Unable to find cvar: {1}]
+L90 leave
+L93 section [No access to cvar]
+L94 kv [en]=[You do not have access to this cvar.]
+L95 leave
+L98 section [Value of cvar]
+L99 kv [#format]=[{1:s},{2:s}]
+L100 kv [en]=[Value of cvar "{1}": "{2}"]
+L101 leave
+L104 section [Cvar changed]
+L105 kv [#format]=[{1:s},{2:s}]
+L106 kv [en]=[Changed cvar "{1}" to "{2}".]
+L107 leave
+L110 section [Config not found]
+L111 kv [#format]=[{1:s}]
+L112 kv [en]=[Config file "{1}" not found.]
+L113 leave
+L116 section [Executed config]
+L117 kv [#format]=[{1:s}]
+L118 kv [en]=[Executed config "{1}".]
+L119 leave
+L122 section [Admin cache refreshed]
+L123 kv [en]=[Admin cache has been refreshed.]
+L124 leave
+L127 section [Invalid Amount]
+L128 kv [en]=[Invalid amount specified]
+L129 leave
+L132 section [Cannot be performed on dead]
+L133 kv [#format]=[{1:s}]
+L134 kv [en]=[This action cannot be performed on dead client "{1}"]
+L135 leave
+L138 section [Player has since died]
+L139 kv [en]=[Action cannot be performed, the player has since died.]
+L140 leave
+L143 section [Vote in Progress]
+L144 kv [en]=[A vote is already in progress.]
+L145 leave
+L148 section [Vote Not In Progress]
+L149 kv [en]=[A vote is not in progress at this time.]
+L150 leave
+L153 section [Cancelled Vote]
+L154 kv [en]=[Cancelled the vote.]
+L155 leave
+L158 section [Cancel vote]
+L159 kv [en]=[Cancel vote]
+L160 leave
+L163 section [Vote Select]
+L164 kv [#format]=[{1:s},{2:s}]
+L165 kv [en]=[{1} has chosen {2}.]
+L166 leave
+L169 section [No Votes Cast]
+L170 kv [en]=[No votes were cast.]
+L171 leave
+L174 section [Vote Delay Minutes]
+L175 kv [#format]=[{1:d}]
+L176 kv [en]=[You must wait {1} minutes before starting another vote.]
+L177 leave
+L180 section [Vote Delay Seconds]
+L181 kv [#format]=[{1:d}]
+L182 kv [en]=[You must wait {1} seconds before starting another vote.]
+L183 leave
+L186 section [Could not connect to database]
+L187 kv [en]=[Could not connect to the database.]
+L188 leave
+L191 section [Failed to query database]
+L192 kv [en]=[Failed to query database.]
+L193 leave
+L196 section [Invalid SteamID specified]
+L197 kv [en]=[You have specified an invalid Steam ID (must start with 'STEAM_').]
+L198 leave
+L201 section [Reload admins]
+L202 kv [en]=[Reload admins]
+L203 leave
+L206 section [Command is in-game only]
+L207 kv [en]=[This command can only be used in-game.]
+L208 leave
+L211 section [Target must be dead]
+L212 kv [en]=[This command can only be used on dead players.]
+L213 leave
+L216 section [Target must be alive]
+L217 kv [en]=[This command can only be used on alive players.]
+L218 leave
+L221 section [Target is not in game]
+L222 kv [en]=[The given player is not fully in-game yet.]
+L223 leave
+L226 section [Cannot participate in vote]
+L227 kv [en]=[You cannot participate in this vote.]
+L228 leave
+L231 section [Cannot change vote]
+L232 kv [en]=[You cannot change your selection for this vote.]
+L233 leave
+L236 section [On]
+L237 kv [en]=[On]
+L238 leave
+L241 section [Off]
+L242 kv [en]=[Off]
+L243 leave
+L246 section [Say all]
+L247 kv [#format]=[{1:s}]
+L248 kv [en]=[(ALL) {1}]
+L249 leave
+L252 section [Chat admins]
+L253 kv [#format]=[{1:N}]
+L254 kv [en]=[(ADMINS) {1}]
+L255 leave
+L258 section [Chat to admins]
+L259 kv [#format]=[{1:N}]
+L260 kv [en]=[(TO ADMINS) {1}]
+L261 leave
+L264 section [Private say to]
+L265 kv [#format]=[{1:N},{2:N}]
+L266 kv [en]=[(Private to {1}) {2}]
+L267 leave
+L268 leave
+end halted=0 failed=0
+result 0 line 269 col 1 err [Unknown error]
+exit 0

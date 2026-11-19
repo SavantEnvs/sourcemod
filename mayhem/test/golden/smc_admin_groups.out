@@ -1,0 +1,15 @@
+start
+L2 section [Groups]
+L14 section [Default]
+L15 kv [immunity]=[1]
+L16 leave
+L19 section [Full Admins]
+L28 section [Overrides]
+L29 leave
+L30 kv [flags]=[abcdefghiz]
+L33 kv [immunity]=[99]
+L34 leave
+L35 leave
+end halted=0 failed=0
+result 0 line 37 col 1 err [Unknown error]
+exit 0

@@ -1,0 +1,14 @@
+
+sourcepawn/tests/basic/huge-array-validates.sp(3) : warning 203: symbol is never used: "buf"
+     3 |     int buf[8192];
+-------------------------^
+Code size: 10 bytes
+Data size: 0 bytes
+
+1 Warning.
+exit 0
+publics 1
+public main
+natives 0
+valid 1 
+exit 0

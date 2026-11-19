@@ -1,0 +1,31 @@
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(6) : warning 238: 'int:' is an illegal cast; use view_as<int>(expression)
+     6 | void ShowInt(int:x[]) {}
+----------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(13) : error 450: no viable conversion from 'int[6]' to 'Tag[]'
+    13 |     ShowTag(a);
+---------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(14) : error 450: no viable conversion from 'Tag[3]' to 'int[]'
+    14 |     ShowInt(t);
+---------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(15) : error 450: no viable conversion from 'Tag[3]' to 'Other[]'
+    15 |     ShowOther(t);
+-----------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(16) : error 473: no viable conversion from 'Tag[3]' (stack array) to 'int16[]' (heap array)
+    16 |     ShowI16(t);
+---------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(17) : error 450: no viable conversion from 'int[6]' to 'Tag[3]'
+    17 |     ShowTagFixed(a);
+--------------------------^
+
+sourcepawn/tests/compile-only/fail-array-tag-punning.sp(18) : error 450: no viable conversion from 'char[6]' to 'Tag[]'
+    18 |     ShowTag("hello");
+---------------------^
+
+6 Errors.
+exit 1

@@ -1,0 +1,8 @@
+section [general] inv=0 close=1 extra=0
+kv [key]=[value] inv=0 eq=1 q=0
+kv ["quoted key"]=[quoted ; value] inv=1 eq=1 q=1
+kv [bad line here]=[(null)] inv=0 eq=0 q=0
+section [sec2] inv=0 close=1 extra=1
+kv [k2]=[(null)] inv=0 eq=1 q=0
+result 1 line 8 col 0
+exit 0

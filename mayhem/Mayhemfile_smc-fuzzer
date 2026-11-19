@@ -1,0 +1,9 @@
+project: savantenvs/sourcemod
+target: smc-fuzzer
+cmds:
+  - cmd: /mayhem/mayhem/out/smc_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/smc-fuzzer/testsuite

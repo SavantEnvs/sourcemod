@@ -1,0 +1,20 @@
+smc_common_games    text_check smc gamedata/core.games/common.games.txt
+smc_core_cfg        text_check smc configs/core.cfg
+smc_admin_groups    text_check smc configs/admin_groups.cfg
+smc_common_phrases  text_check smc translations/common.phrases.txt
+smc_cstrike_games   text_check smc gamedata/sdktools.games/game.cstrike.txt
+smc_bad             text_check smc mayhem/test/inputs/bad.smc
+ini_admins_simple   text_check ini configs/admins_simple.ini
+ini_sample          text_check ini mayhem/ini-fuzzer/testsuite/sample.ini
+lump_entities       text_check lump mayhem/lump-fuzzer/testsuite/entities.txt
+lump_bad            text_check lump mayhem/test/inputs/bad_lump.txt
+smx_ellipses        smx_check sourcepawn/tests/ellipses-int64.smx
+smx_truncated       smx_check mayhem/test/inputs/truncated.smx
+spc_minimal         spcomp_check sourcepawn/tests/basic/minimal-script.sp
+spc_float_cvt       spcomp_check sourcepawn/tests/basic/float-cvt.sp
+spc_view_as         spcomp_check sourcepawn/tests/basic/view-as-to-methodmap.sp
+spc_huge_array      spcomp_check sourcepawn/tests/basic/huge-array-validates.sp
+spc_paren_lvalue    spcomp_check sourcepawn/tests/basic/assign-to-paren-lvalue.sp
+spc_fail_keyword    spcomp_check sourcepawn/tests/compile-only/fail-argument-name-is-keyword.sp
+spc_fail_tag_pun    spcomp_check sourcepawn/tests/compile-only/fail-array-tag-punning.sp
+spc_fail_void_var   spcomp_check sourcepawn/tests/compile-only/fail-assign-void-to-var.sp

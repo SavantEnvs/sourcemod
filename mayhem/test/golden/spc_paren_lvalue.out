@@ -1,0 +1,15 @@
+
+sourcepawn/tests/basic/assign-to-paren-lvalue.sp(3) : warning 209: function has explicit 'int' tag but does not return a value
+     3 | public int main()
+--------------------^
+Code size: 25 bytes
+Data size: 0 bytes
+
+1 Warning.
+exit 0
+publics 1
+public main
+natives 1
+native printnum
+valid 1 
+exit 0

@@ -1,0 +1,129 @@
+start
+L13 section [Games]
+L16 section [cstrike]
+L18 section [Keys]
+L19 kv [SlapSoundCount]=[3]
+L20 kv [SlapSound1]=[player/damage1.wav]
+L21 kv [SlapSound2]=[player/damage2.wav]
+L22 kv [SlapSound3]=[player/damage3.wav]
+L24 kv [GameRulesProxy]=[CCSGameRulesProxy]
+L25 kv [GameRulesDataTable]=[cs_gamerules_data]
+L26 leave
+L29 section [Offsets]
+L31 section [SetOwnerEntity]
+L32 kv [windows]=[18]
+L33 kv [windows64]=[18]
+L34 kv [linux]=[19]
+L35 kv [linux64]=[19]
+L36 leave
+L38 section [GiveNamedItem]
+L39 kv [windows]=[409]
+L40 kv [windows64]=[409]
+L41 kv [linux]=[410]
+L42 kv [linux64]=[410]
+L43 leave
+L45 section [RemovePlayerItem]
+L46 kv [windows]=[277]
+L47 kv [windows64]=[277]
+L48 kv [linux]=[278]
+L49 kv [linux64]=[278]
+L50 leave
+L52 section [Weapon_GetSlot]
+L53 kv [windows]=[275]
+L54 kv [windows64]=[275]
+L55 kv [linux]=[276]
+L56 kv [linux64]=[276]
+L57 leave
+L59 section [Ignite]
+L60 kv [windows]=[216]
+L61 kv [windows64]=[216]
+L62 kv [linux]=[217]
+L63 kv [linux64]=[217]
+L64 leave
+L66 section [Extinguish]
+L67 kv [windows]=[220]
+L68 kv [windows64]=[220]
+L69 kv [linux]=[221]
+L70 kv [linux64]=[221]
+L71 leave
+L73 section [Teleport]
+L74 kv [windows]=[111]
+L75 kv [windows64]=[111]
+L76 kv [linux]=[112]
+L77 kv [linux64]=[112]
+L78 leave
+L80 section [CommitSuicide]
+L81 kv [windows]=[448]
+L82 kv [windows64]=[448]
+L83 kv [linux]=[448]
+L84 kv [linux64]=[448]
+L85 leave
+L87 section [GetVelocity]
+L88 kv [windows]=[144]
+L89 kv [windows64]=[144]
+L90 kv [linux]=[145]
+L91 kv [linux64]=[145]
+L92 leave
+L94 section [EyeAngles]
+L95 kv [windows]=[135]
+L96 kv [windows64]=[135]
+L97 kv [linux]=[136]
+L98 kv [linux64]=[136]
+L99 leave
+L101 section [AcceptInput]
+L102 kv [windows]=[38]
+L103 kv [windows64]=[38]
+L104 kv [linux]=[39]
+L105 kv [linux64]=[39]
+L106 leave
+L108 section [SetEntityModel]
+L109 kv [windows]=[26]
+L110 kv [windows64]=[26]
+L111 kv [linux]=[27]
+L112 kv [linux64]=[27]
+L113 leave
+L115 section [WeaponEquip]
+L116 kv [windows]=[268]
+L117 kv [windows64]=[268]
+L118 kv [linux]=[269]
+L119 kv [linux64]=[269]
+L120 leave
+L122 section [Activate]
+L123 kv [windows]=[35]
+L124 kv [windows64]=[35]
+L125 kv [linux]=[36]
+L126 kv [linux64]=[36]
+L127 leave
+L129 section [PlayerRunCmd]
+L130 kv [windows]=[427]
+L131 kv [windows64]=[427]
+L132 kv [linux]=[428]
+L133 kv [linux64]=[428]
+L134 leave
+L136 section [GiveAmmo]
+L137 kv [windows]=[259]
+L138 kv [windows64]=[259]
+L139 kv [linux]=[260]
+L140 kv [linux64]=[260]
+L141 leave
+L143 section [GetAttachment]
+L144 kv [windows]=[212]
+L145 kv [windows64]=[212]
+L146 kv [linux]=[213]
+L147 kv [linux64]=[213]
+L148 leave
+L149 leave
+L152 section [Signatures]
+L154 section [LookupAttachment]
+L157 kv [library]=[server]
+L158 kv [windows]=[\x55\x8B\xEC\x56\x8B\xF1\x80\xBE\x2A\x03\x00\x00\x00\x75\x2A\x83\xBE\x2A\x04\x00\x00\x00\x75\x2A\xE8\x2A\x2A\x2A\x2A\x85\xC0\x74\x2A\x8B\xCE\xE8\x2A\x2A\x2A\x2A\x8B\x86\x2A\x04\x00\x00\x85\xC0\x74\x2A\x83\x38\x00\x74\x2A\xFF\x75\x08\x50\xE8\x2A\x2A\x2A\x2A\x83\xC4\x08\x40]
+L159 kv [windows64]=[\x48\x89\x5C\x24\x08\x57\x48\x83\xEC\x20\x80\xB9\x55\x04\x00\x00\x00\x48\x8B\xFA\x48\x8B\xD9\x75\x2A\x48\x83\xB9\xB0\x05\x00\x00\x00\x75\x2A\xE8\x2A\x2A\x2A\x2A\x48\x85\xC0\x74\x2A\x48\x8B\xCB\xE8\x2A\x2A\x2A\x2A\x48\x8B\x8B\xB0\x05\x00\x00\x48\x85\xC9\x74\x2A\x48\x83\x39\x00\x74\x2A\x48\x8B\xD7\xE8]
+L160 kv [linux]=[@_ZN14CBaseAnimating16LookupAttachmentEPKc]
+L161 kv [linux64]=[@_ZN14CBaseAnimating16LookupAttachmentEPKc]
+L162 leave
+L163 leave
+L164 leave
+L165 leave
+end halted=0 failed=0
+result 0 line 166 col 1 err [Unknown error]
+exit 0

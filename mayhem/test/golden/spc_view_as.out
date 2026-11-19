@@ -1,0 +1,10 @@
+
+Code size: 22 bytes
+Data size: 0 bytes
+exit 0
+publics 1
+public main
+natives 1
+native printnum
+valid 1 
+exit 0

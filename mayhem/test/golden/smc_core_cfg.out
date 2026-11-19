@@ -1,0 +1,26 @@
+start
+L6 section [Core]
+L13 kv [Logging]=[on]
+L22 kv [LogMode]=[daily]
+L31 kv [LogTimeFormat]=[default]
+L39 kv [ServerLang]=[en]
+L44 kv [PublicChatTrigger]=[!]
+L49 kv [SilentChatTrigger]=[/]
+L58 kv [SilentFailSuppress]=[no]
+L64 kv [PassInfoVar]=[_password]
+L73 kv [AllowClLanguageVar]=[On]
+L80 kv [DisableAutoUpdate]=[no]
+L88 kv [ForceRestartAfterUpdate]=[no]
+L94 kv [AutoUpdateURL]=[http://update.sourcemod.net/update/]
+L100 kv [DebugSpew]=[no]
+L108 kv [SteamAuthstringValidation]=[yes]
+L118 kv [BlockBadPlugins]=[yes]
+L128 kv [DatabasePluginUnload]=[discard]
+L135 kv [SlowScriptTimeout]=[8]
+L148 kv [FollowCSGOServerGuidelines]=[yes]
+L159 kv [JITMetadata]=[default]
+L166 kv [EnableLineDebugging]=[no]
+L167 leave
+end halted=0 failed=0
+result 0 line 168 col 1 err [Unknown error]
+exit 0

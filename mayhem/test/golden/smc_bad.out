@@ -1,0 +1,8 @@
+start
+L2 section [Root]
+L3 kv [a]=[1]
+L4 kv [esc]=[x	y"z]
+L6 section [Sub]
+end halted=1 failed=0
+result 6 line 6 col 18 err [Section declared with unknown tokens]
+exit 0

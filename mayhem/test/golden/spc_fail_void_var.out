@@ -1,0 +1,11 @@
+
+sourcepawn/tests/compile-only/fail-assign-void-to-var.sp(5) : error 466: void result cannot be used in an expression
+     5 |     int crab = f();
+-------------------------^
+
+sourcepawn/tests/compile-only/fail-assign-void-to-var.sp(5) : warning 204: symbol is assigned a value that is never used: "crab"
+     5 |     int crab = f();
+-----------------^
+
+1 Error.
+exit 1

@@ -1,0 +1,15 @@
+
+sourcepawn/tests/compile-only/fail-argument-name-is-keyword.sp(1) : error 001: expected token: "-identifier-", but found "object"
+     1 | public void ObjectVariable(int object, int blah)
+------------------------------------^
+
+sourcepawn/tests/compile-only/fail-argument-name-is-keyword.sp(1) : error 437: functions in global scope must use braces
+     1 | public void ObjectVariable(int object, int blah)
+------------------------------------^
+
+sourcepawn/tests/compile-only/fail-argument-name-is-keyword.sp(1) : error 001: expected token: ";", but found "int"
+     1 | public void ObjectVariable(int object, int blah)
+----------------------------------------------^
+
+3 Errors.
+exit 1

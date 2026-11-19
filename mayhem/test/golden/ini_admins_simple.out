@@ -1,0 +1,46 @@
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [// READ THIS CAREFULLY! SEE BOTTOM FOR EXAMPLES]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [// For each admin, you need three settings:]=[(null)] inv=1 eq=0 q=0
+kv [//  "identity"		"permissions"		"password"]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [// For the Identity, you can use a SteamID or Name.  To use an IP address, prepend a ! character.]=[(null)] inv=1 eq=0 q=0
+kv [// For the Permissions, you can use a flag string and an optional password.]=[(null)] inv=0 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [// PERMISSIONS:]=[(null)] inv=1 eq=0 q=0
+kv [//  Flag definitions are in "admin_levels.cfg"]=[(null)] inv=1 eq=0 q=0
+kv [//  You can combine flags into a string like this:]=[(null)] inv=1 eq=0 q=0
+kv [//  "abcdefgh"]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//  If you want to specify a group instead of a flag, use an @ symbol.  Example:]=[(null)] inv=1 eq=0 q=0
+kv [//  "@Full Admins"]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//	You can also specify immunity values.  Two examples:]=[(null)] inv=1 eq=0 q=0
+kv [//	"83:abcdefgh"			//Immunity is 83, flags are abcdefgh]=[(null)] inv=1 eq=0 q=0
+kv [//	"6:@Full Admins"		//Immunity is 6, group is "Full Admins"]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//	Immunity values can be any number.  An admin cannot target an admin with]=[(null)] inv=0 eq=0 q=0
+kv [//	a higher access value (see sm_immunity_mode to tweak the rules).  Default]=[(null)] inv=1 eq=0 q=0
+kv [//  immunity value is 0 (no immunity).]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [// PASSWORDS:]=[(null)] inv=1 eq=0 q=0
+kv [//  Passwords are generally not needed unless you have name-based authentication.]=[(null)] inv=0 eq=0 q=0
+kv [//  In this case, admins must type this in their console:]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//   setinfo "KEY" "PASSWORD"]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//  Where KEY is the "PassInfoVar" setting in your core.cfg file, and "PASSWORD"]=[(null)] inv=1 eq=0 q=0
+kv [//  is their password.  With name based authentication, this must be done before]=[(null)] inv=0 eq=0 q=0
+kv [//  changing names or connecting.  Otherwise, SourceMod will automatically detect]=[(null)] inv=0 eq=0 q=0
+kv [//  the password being set.]=[(null)] inv=0 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [////////////////////////////////]=[(null)] inv=0 eq=0 q=0
+kv [// Examples: (do not put // in front of real lines, as // means 'comment')]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [//   "STEAM_0:1:16"		"bce"				//generic, kick, unban for this steam ID, no immunity]=[(null)] inv=1 eq=0 q=0
+kv [//   "!127.0.0.1"		"99:z"				//all permissions for this ip, immunity value is 99]=[(null)] inv=1 eq=0 q=0
+kv [//   "BAILOPAN"			"abc"	"Gab3n"		//name BAILOPAN, password "Gab3n": gets reservation, generic, kick]=[(null)] inv=1 eq=0 q=0
+kv [//]=[(null)] inv=0 eq=0 q=0
+kv [////////////////////////////////]=[(null)] inv=0 eq=0 q=0
+result 1 line 47 col 0
+exit 0
